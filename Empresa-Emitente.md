@@ -1,0 +1,1 @@
+Descreve os métodos para as operações referentes as Empresas Emitentes.
