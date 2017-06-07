@@ -12,7 +12,7 @@ Usar o putenv para setar o TOKEN do SNFe:
 
 `$ServiceEmpresas = new SNFe\Empresas();`
 
-Para criar a Empresa o SNFe espera uma array com os seguintes dados:
+Para criar a Empresa a API espera uma array com os seguintes dados:
 
 `$empresaNova = [`
     `'razao_social'=>'',`
@@ -38,8 +38,39 @@ Em caso de sucesso a API irá retornar o objeto criado com a ID. A ID será nece
 
 # **Criar Certificado**
 
-A API trabalha com o certificado tipo A1 e para a emissão dos documentos fiscais precisamos criar o certificado e após isto vincular a empresa. Um certificado pode ser vinculado a mais de uma empresa (Matriz e Filiais), por isto a API faz a criação em dois passos.
+A API trabalha com o certificado tipo A1 (eCNPJ ou NFe), arquivo do tipo .pfx,  e para a emissão dos documentos fiscais precisamos criar o certificado e após isto vincular a empresa. Um certificado pode ser vinculado a mais de uma empresa (Matriz e Filiais), por isto a API faz a criação em dois passos.
 
 É necessário criar o serviço para comunicação com a API: 
 
 `$ServiceCertificados = new SNFe\Certificados();`
+
+Para criar o Certificado a API espera uma array com os seguintes dados:
+
+`$certificadoNovo = [`
+    `'pass'=>'SENHA_DO_CERTIFICADO',`
+    `'conteudo'=>'CONTEUDO_DO_CERTIFICADO'`
+`];`
+
+Os dois campos são obrigatórios. O campo CONTEUDO deve ser uma string codificada em base64.
+
+`$ret = $ServiceCertificados->create(['data'=>$certificadoNovo]);`
+
+Em caso de sucesso a API irá retornar o objeto criado com a ID.
+
+# **Vincular Certificado**
+
+Agora vamos vincular o Certificado com a Empresa.
+
+É necessário criar o serviço para comunicação com a API: 
+
+`$ServiceCertificadosEmpresas = new SNFe\CertificadosEmpresas();`
+
+Para vincular o Certificado com a Empresa a API espera uma array com os seguintes dados:
+
+`$certificadoEmpresaNovo = [`
+    `'certificados_id'=>'ID_CERTIFICADO_NA_API',`
+    `'empresas_id'=>'ID_EMPRESA_NA_API'`
+`];`
+
+`$ret = $ServiceCertificadosEmpresas->create(['data'=>$certificadoEmpresaNovo]);`
+
