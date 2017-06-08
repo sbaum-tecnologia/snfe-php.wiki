@@ -111,5 +111,7 @@ Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
      `'pais_id'=>'Código IBGE do País,`
      `'estado_id'=>'Código IBGE do Estado,`
      `'cidade_id'=>'Código IBGE da Cidade,`
+     `'nfce_id_token'=>'Código IBGE da Cidade,`
+     `'nfce_token'=>'Código IBGE da Cidade,`
 `];`
 
