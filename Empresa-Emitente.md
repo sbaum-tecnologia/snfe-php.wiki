@@ -88,7 +88,7 @@ Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
     `'empresas_id'=>'ID_EMPRESA_NA_API',`<br>
     `'tp_tpImp'=>'Formato de Impressão do DANFE, Inteiro conforme as opções seguintes (0=>'0-Sem geração de 
                   DANFE',1=>'1-DANFE normal, Retrato',2=>'2-DANFE normal, Paisagem',3=>'3-DANFE 
-                  Simplificado',4=>'4-DANFE NFC-e',5=>'5-DANFE NFC-e em mensagem eletrônica ),`>br>
+                  Simplificado',4=>'4-DANFE NFC-e',5=>'5-DANFE NFC-e em mensagem eletrônica ),`<br>
     `'tp_tpEmis'=>'Forma de Emissão, Inteiro conforme as opções seguintes (1=>'1-Emissão normal (não em 
                   contingência)',2=>' 2-Contingência FS-IA, com impressão do DANFE em formulário de segurança',3=>'3-
                   Contingência SCAN (Sistema de Contingência do Ambiente Nacional) ',4=>'4-Contingência DPEC (Declaração 
