@@ -52,49 +52,49 @@ Agora vamos criar as linhas da nota fiscal com os detalhes dos produtos. O array
 Abaixo temos a estrutura para criar a Nota Fiscal. São obrigatórios os seguintes campos: EMPRESAS_ID, INVOICE_LINES, TP_NF, TP_DOC, SERIE, TP_FRETE, POSICAOFISCAL_ID, TP_IDDEST, TP_FINNFE, TP_INDFINAL, TP_INDPRES, NATOPE, CNPJ_CPF, NOME, TP_FISCAL, LOGRADOURO, NUMERO, CEP, BAIRRO, ESTADO_ID, CIDADE_ID, PAIS_ID, TP_INDPAG
 
 `$nfeNova = [`<br>
-	`'empresas_id',`<br>
+	`'empresas_id'=>'ID_EMPRESA_NA_API',`<br>
         `'invoice_lines'=>$invoice_lines,`<br>
         `'tp_nf'=>'Tipo da Nota, Inteiro conforme as opções seguintes(0=>Entrada,1=>Saida)',`<br>
         `'tp_doc'=>'Documento Fiscal, Inteiro conforme as opções seguintes (55=>NFe,65=>NFCe)',`<br>
         `'serie'=>'ID_SERIE',`<br>
         `'tp_frete'=>'Tipo do Frete, Inteiro conforme as opções seguintes(0=>Por Conta do Emitente - CIF,1=>Por Conta do Destinatário/remetente - FOB, 2=>Por Conta de Terceiros,9=>Sem Frete)',`<br>
-        `'posicaofiscal_id',`<br>
-        `'observacoes';`<br>
-        `'valor_frete',`<br>
-        `'valor_seguro',`<br>
-        `'valor_outros',`<br>
-        `'valor_desconto',`<br>
-        `'peso_liquido',`<br>
-        `'peso_bruto',`<br>
-        `'volume',`<br>
-        `'vol_especie',`<br>
-        `'vol_marca',`<br>
-        `'vol_numero',`<br>
-        `'valor_aprox_tributos',`<br>
-        `'tp_idDest' =>'Local de Destino da Operação,(1=>Operação interna,2=>Operação interestadual,3=>Operação com exterior)',`<br>
-        `'tp_finNFe'=>'Finalidade de Emissão da NF-e(1=>1-NF-e normal,2=>2-NF-e complementar,3=>3-NF-e de ajuste,4=>4-Devolução)',`<br>
-        `'tp_indFinal'=>'Operação com Consumidor Final(0=>Não,1=>Consumidor Final)',`<br>
-        `'tp_indPres'=>'Indicador de Presença do Comprador (0=>Não se aplica,1=>Operação presencial,2=>Operação não presencial, pela Internet,3=>Operação não presencial, Teleatendimento,4=>NFC-e em operação com entrega a domicílio,9=>Operação não presencial, outros)',`<br>
+        `'posicaofiscal_id=>'ID_POSICAOFISCAL_NA_API',`<br>
+        `'observacoes'=>'';`<br>
+        `'valor_frete'=>0,00,`<br>
+        `'valor_seguro'=>0,00,`<br>
+        `'valor_outros'=>0,00,`<br>
+        `'valor_desconto'=>0,00,`<br>
+        `'peso_liquido'=>0,00,`<br>
+        `'peso_bruto'=>0,00,`<br>
+        `'volume'=>0,`<br>
+        `'vol_especie'=>'',`<br>
+        `'vol_marca'=>'',`<br>
+        `'vol_numero'=>0,`<br>
+        `'valor_aprox_tributos'=>0,00,`<br>
+        `'tp_idDest' =>'Local de Destino da Operação, Inteiro conforme as opções seguintes(1=>Operação interna,2=>Operação interestadual,3=>Operação com exterior)',`<br>
+        `'tp_finNFe'=>'Finalidade de Emissão da NF-e, Inteiro conforme as opções seguintes(1=>1-NF-e normal,2=>2-NF-e complementar,3=>3-NF-e de ajuste,4=>4-Devolução)',`<br>
+        `'tp_indFinal'=>'Operação com Consumidor Final, Inteiro conforme as opções seguintes(0=>Não,1=>Consumidor Final)',`<br>
+        `'tp_indPres'=>'Indicador de Presença do Comprador, Inteiro conforme as opções seguintes (0=>Não se aplica,1=>Operação presencial,2=>Operação não presencial, pela Internet,3=>Operação não presencial, Teleatendimento,4=>NFC-e em operação com entrega a domicílio,9=>Operação não presencial, outros)',`<br>
         `'dhCont'=>'Data e Hora de entrada em contingência',`<br>
         `'xJust'=>'Justificativa de entrada em Contingência',`<br>
         `'natOpe'=>'Natureza da Operação',`<br>
         `'cpr_lines'=>$faturas,`<br>
 	`'transportadora'=>$transportadora,`<br>
-        `'cnpj_cpf',`<br>
-        `'insc_estadual',`<br>
-        `'nome',`<br>
-        `'tp_fiscal'=>'Tipo Fiscal(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',`
-        `'logradouro',`<br>
-        `'numero',`<br>
-        `'cep',`<br>
-        `'complemento',`<br>
-        `'bairro',`<br>
+        `'cnpj_cpf'=>'',`<br>
+        `'insc_estadual'=>'',`<br>
+        `'nome'=>'',`<br>
+        `'tp_fiscal'=>'Tipo Fiscal, Inteiro conforme as opções seguintes(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',`
+        `'logradouro'=>'',`<br>
+        `'numero'=>'',`<br>
+        `'cep'=>'00000-000',`<br>
+        `'complemento'=>'',`<br>
+        `'bairro'=>'',`<br>
         `'estado_id'=>'Código IBGE do Estado',`<br>
         `'cidade_id'=>'Código IBGE da Cidade',`<br>
         `'pais_id'=>'Código IBGE do País',`<br>
-        `'email',`<br>
-        `'telefone',`<br>
-        `'tp_indPag'=>'Indicador (NF-e/NFC-e) (0=>Pagamento à Vista,1=>1-Pagamento à Prazo,2=>2-Outros)'`<br>
+        `'email'=>'',`<br>
+        `'telefone'=>'',`<br>
+        `'tp_indPag'=>'Indicador, Inteiro conforme as opções seguintes (NF-e/NFC-e) (0=>Pagamento à Vista,1=>1-Pagamento à Prazo,2=>2-Outros)'`<br>
   `];`
 
 
