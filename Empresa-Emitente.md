@@ -14,20 +14,20 @@ Usar o putenv para setar o TOKEN do SNFe:
 
 Para criar a Empresa a API espera uma array com os seguintes dados:
 
-`$empresaNova = [`
-    `'razao_social'=>'',`
-    `'nome_fantasia'=>'',`
-    `'cnpj'=>'12.345.678/0001-90',`    
-    `'endereco'=>'',`
-    `'numero'=>'',`
-    `'complemento'=>'',`
-    `'bairro'=>'',`
-    `'cidade'=>'',`
-    `'estado'=>'',`
-    `'cep'=>'',`
-    `'responsavel_nome'=>'XXXXXXXXXXXXXX',`
-    `'responsavel_email'=>'xx@xx.com',`
-    `'responsavel_telefone'=>'(99)9999-9999',`
+`$empresaNova = [`<br>
+    `'razao_social'=>'',`<br>
+    `'nome_fantasia'=>'',`<br>
+    `'cnpj'=>'12.345.678/0001-90',`<br>
+    `'endereco'=>'',`<br>
+    `'numero'=>'',`<br>
+    `'complemento'=>'',`<br>
+    `'bairro'=>'',`<br>
+    `'cidade'=>'',`<br>
+    `'estado'=>'',`<br>
+    `'cep'=>'',`<br>
+    `'responsavel_nome'=>'XXXXXXXXXXXXXX',`<br>
+    `'responsavel_email'=>'xx@xx.com',`<br>
+    `'responsavel_telefone'=>'(99)9999-9999',`<br>
 `];`
 
 São obrigatórios os campos CNPJ, RESPONSAVEL_NOME, RESPONSAVEL_EMAIL, RESPONSAVEL_TELEFONE. Caso não sejam enviados os demais campos o SNFe irá buscar estes dados no cadastro da SRF.
@@ -84,35 +84,35 @@ Após termos criado a Empresa, vinculado o Certificado com a Empresa, precisamos
 
 Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
 
-`$empresaInvoiceNovo = [`
-    `'empresas_id'=>'ID_EMPRESA_NA_API',`
+`$empresaInvoiceNovo = [`<br>
+    `'empresas_id'=>'ID_EMPRESA_NA_API',`<br>
     `'tp_tpImp'=>'Formato de Impressão do DANFE, Inteiro conforme as opções seguintes (0=>'0-Sem geração de 
                   DANFE',1=>'1-DANFE normal, Retrato',2=>'2-DANFE normal, Paisagem',3=>'3-DANFE 
-                  Simplificado',4=>'4-DANFE NFC-e',5=>'5-DANFE NFC-e em mensagem eletrônica ),`
+                  Simplificado',4=>'4-DANFE NFC-e',5=>'5-DANFE NFC-e em mensagem eletrônica ),`>br>
     `'tp_tpEmis'=>'Forma de Emissão, Inteiro conforme as opções seguintes (1=>'1-Emissão normal (não em 
                   contingência)',2=>' 2-Contingência FS-IA, com impressão do DANFE em formulário de segurança',3=>'3-
                   Contingência SCAN (Sistema de Contingência do Ambiente Nacional) ',4=>'4-Contingência DPEC (Declaração 
                   Prévia da Emissão em Contingência)',5=>'5-Contingência FS-DA, com impressão do DANFE em formulário de 
                   segurança',6=>'6-Contingência SVC-AN (SEFAZ Virtual de Contingência do AN)',7=>'7-Contingência SVC-RS 
-                  (SEFAZ Virtual de Contingência do RS)',9=>'9-Contingência off-line da NFC-e')',`
-     `'tp_Amb'=>'Identificação do Ambiente, Inteiro conforme as opções seguintes('1'=>'1-Produção','2'=>'2-Homologação'),`
-     `'telefone'=>'Telefone para impressão na DANFE,`
-     `'email'=>'E-mail para impressão na DANFE,`
-     `'serie_55'=>'Série - NFe (INTEIRO) ,`
-     `'serie_65'=>'Série - NFCe (INTEIRO),`
+                  (SEFAZ Virtual de Contingência do RS)',9=>'9-Contingência off-line da NFC-e')',`<br>
+     `'tp_Amb'=>'Identificação do Ambiente, Inteiro conforme as opções seguintes('1'=>'1-Produção','2'=>'2-Homologação'),`<br>
+     `'telefone'=>'Telefone para impressão na DANFE,`<br>
+     `'email'=>'E-mail para impressão na DANFE,`<br>
+     `'serie_55'=>'Série - NFe (INTEIRO) ,`<br>
+     `'serie_65'=>'Série - NFCe (INTEIRO),`<br>
      `'tp_CRT'=>'Código de Regime Tributário, Inteiro conforme as opções seguintes (1=>'1-Simples Nacional',2=>'2-Simples 
-                Nacional excesso de sub-limite de receita bruta',3=>'3-Regime Normal'),`
-     `'inscricao_estadual'=>'INSC_ESTADUAL,`
-     `'endereco'=>'Logradouro para impressão na DANFE,`
-     `'numero'=>'Número do logradouro para impressão na DANFE,`
-     `'complemento'=>'Complemento do endereço para impressão na DANFE,`
-     `'bairro'=>'Bairro para impressão na DANFE,`
-     `'cep'=>'CEP para impressão na DANFE,`
-     `'pais_id'=>'Código IBGE do País,`
-     `'estado_id'=>'Código IBGE do Estado,`
-     `'cidade_id'=>'Código IBGE da Cidade,`
-     `'nfce_id_token'=>'Código IBGE da Cidade,`
-     `'nfce_token'=>'Código IBGE da Cidade,`
+                Nacional excesso de sub-limite de receita bruta',3=>'3-Regime Normal'),`<br>
+     `'inscricao_estadual'=>'INSC_ESTADUAL,`<br>
+     `'endereco'=>'Logradouro para impressão na DANFE,`<br>
+     `'numero'=>'Número do logradouro para impressão na DANFE,`<br>
+     `'complemento'=>'Complemento do endereço para impressão na DANFE,`<br>
+     `'bairro'=>'Bairro para impressão na DANFE,`<br>
+     `'cep'=>'CEP para impressão na DANFE,`<br>
+     `'pais_id'=>'Código IBGE do País,`<br>
+     `'estado_id'=>'Código IBGE do Estado,`<br>
+     `'cidade_id'=>'Código IBGE da Cidade,`<br>
+     `'nfce_id_token'=>'Código IBGE da Cidade,`<br>
+     `'nfce_token'=>'Código IBGE da Cidade,`<br>
 `];`
 
 `$ret = $ServiceEmpresasInvoice->create(['data'=>$empresaInvoiceNovo]);`
