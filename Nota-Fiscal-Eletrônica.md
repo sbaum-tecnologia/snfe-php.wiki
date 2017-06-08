@@ -97,4 +97,13 @@ Abaixo temos a estrutura para criar a Nota Fiscal. São obrigatórios os seguint
         `'tp_indPag'=>'Indicador, Inteiro conforme as opções seguintes (NF-e/NFC-e) (0=>Pagamento à Vista,1=>1-Pagamento à Prazo,2=>2-Outros)'`<br>
   `];`
 
+Vamos criar o serviço para a comunicação com a API.
+
+`$ServiceActions = new SNFe\Actions();`
+
+Agora fazemos a chamada do método criarNota() da API passando o array criado:
+
+`$ret =  $ServiceActions->criarNota(['data'=>$nfeNova]);`
+
+Em caso de sucesso o retorno irá trazer um array com o PDF e XML codificados em base64. Em caso de falha trará o motivo.
 
