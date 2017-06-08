@@ -95,24 +95,24 @@ Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
                   Prévia da Emissão em Contingência)',5=>'5-Contingência FS-DA, com impressão do DANFE em formulário de 
                   segurança',6=>'6-Contingência SVC-AN (SEFAZ Virtual de Contingência do AN)',7=>'7-Contingência SVC-RS 
                   (SEFAZ Virtual de Contingência do RS)',9=>'9-Contingência off-line da NFC-e')',`<br>
-     `'tp_Amb'=>'Identificação do Ambiente, Inteiro conforme as opções seguintes('1'=>'1-Produção','2'=>'2-Homologação'),`<br>
-     `'telefone'=>'Telefone para impressão na DANFE,`<br>
-     `'email'=>'E-mail para impressão na DANFE,`<br>
-     `'serie_55'=>'Série - NFe (INTEIRO) ,`<br>
-     `'serie_65'=>'Série - NFCe (INTEIRO),`<br>
+     `'tp_Amb'=>'Identificação do Ambiente, Inteiro conforme as opções seguintes('1'=>'1-Produção','2'=>'2-Homologação')',`<br>
+     `'telefone'=>'Telefone para impressão na DANFE',`<br>
+     `'email'=>'E-mail para impressão na DANFE',`<br>
+     `'serie_55'=>'Série - NFe (INTEIRO)',`<br>
+     `'serie_65'=>'Série - NFCe (INTEIRO)',`<br>
      `'tp_CRT'=>'Código de Regime Tributário, Inteiro conforme as opções seguintes (1=>'1-Simples Nacional',2=>'2-Simples 
-                Nacional excesso de sub-limite de receita bruta',3=>'3-Regime Normal'),`<br>
-     `'inscricao_estadual'=>'INSC_ESTADUAL,`<br>
-     `'endereco'=>'Logradouro para impressão na DANFE,`<br>
-     `'numero'=>'Número do logradouro para impressão na DANFE,`<br>
-     `'complemento'=>'Complemento do endereço para impressão na DANFE,`<br>
-     `'bairro'=>'Bairro para impressão na DANFE,`<br>
-     `'cep'=>'CEP para impressão na DANFE,`<br>
-     `'pais_id'=>'Código IBGE do País,`<br>
-     `'estado_id'=>'Código IBGE do Estado,`<br>
-     `'cidade_id'=>'Código IBGE da Cidade,`<br>
-     `'nfce_id_token'=>'Código IBGE da Cidade,`<br>
-     `'nfce_token'=>'Código IBGE da Cidade,`<br>
+                Nacional excesso de sub-limite de receita bruta',3=>'3-Regime Normal')',`<br>
+     `'inscricao_estadual'=>'INSC_ESTADUAL',`<br>
+     `'endereco'=>'Logradouro para impressão na DANFE',`<br>
+     `'numero'=>'Número do logradouro para impressão na DANFE',`<br>
+     `'complemento'=>'Complemento do endereço para impressão na DANFE',`<br>
+     `'bairro'=>'Bairro para impressão na DANFE',`<br>
+     `'cep'=>'CEP para impressão na DANFE',`<br>
+     `'pais_id'=>'Código IBGE do País',`<br>
+     `'estado_id'=>'Código IBGE do Estado',`<br>
+     `'cidade_id'=>'Código IBGE da Cidade',`<br>
+     `'nfce_id_token'=>'',`<br>
+     `'nfce_token'=>'',`<br>
 `];`
 
 `$ret = $ServiceEmpresasInvoice->create(['data'=>$empresaInvoiceNovo]);`
