@@ -32,26 +32,28 @@ No caso de pagamento parcelado com informação dos detalhes das faturas crie um
 	`]`
 `];`
 
+Agora vamos criar as linhas da nota fiscal com os detalhes dos produtos. O array abaixo contém a estrutura que a API espera a receber. São obrigatórios os seguintes campos DESCRIÇÃO, REF, ORIGEM, PRICE, QUANTIDADE, NCM_ID, UM_ID. É esperado um array para cada linha/produto.
 
+`$invoice_lines = [`
+	`[`
+		`'descricao'=>'Nome do produto(Descrição que irá constar na NFe)',`
+		`'ref'=>'Código do Produto',`
+		`'ean13',`
+		`'origem'=>'Origem,(0=>Nacional, exceto as indicadas nos códigos 3 a 5,1=>Estrangeira - Importação direta, exceto a indicada no código 6,2=>Estrangeira - Adquirida no mercado interno, exceto a indicada no código 7,3=>Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40% (quarenta por cento),4=>Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288/67, e as Leis nºs 8.248/91, 8.387/91, 10.176/01 e 11 . 4 8 4 / 0 7,5=>Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40% (quarenta por cento),6=>Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX,7=>Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX'),`
+		`'observacoes',`
+		`'price',`
+		`'quantidade',`
+		`'ncm_id'=>'Código NCM/TIPI (somente números)',`
+		`'um_id'=>'Unidade de medida (Kg,Un,etc)',`
+		`'xPed',`
+		`'nItemPed',`
+	`]`
+`];`
 
-$invoice_lines = [
-	[
-		'descricao',
-		'ref',
-		'ean13',
-		'origem'=>'Origem,(0=>Nacional, exceto as indicadas nos códigos 3 a 5,1=>Estrangeira - Importação direta, exceto a indicada no código 6,2=>Estrangeira - Adquirida no mercado interno, exceto a indicada no código 7,3=>Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40% (quarenta por cento),4=>Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288/67, e as Leis nºs 8.248/91, 8.387/91, 10.176/01 e 11 . 4 8 4 / 0 7,5=>Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40% (quarenta por cento),6=>Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX,7=>Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX'),
-		'observacoes',
-		'price',
-		'quantidade',
-		'ncm_id',
-		'um_id',
-		'xPed',
-		'nItemPed',
-	]
-];
+Abaixo temos a estrutura para criar a Nota Fiscal. São obrigatórios os seguintes campos: EMPRESAS_ID, INVOICE_LINES, TP_NF, TP_DOC, SERIE, TP_FRETE, POSICAOFISCAL_ID, TP_IDDEST, TP_FINNFE, TP_INDFINAL, TP_INDPRES, NATOPE, CNPJ_CPF, NOME, TP_FISCAL, LOGRADOURO, NUMERO, CEP, BAIRRO, ESTADO_ID, CIDADE_ID, PAIS_ID, TP_INDPAG
 
 $nfeNova = [
-		'empresas_id',        
+	'empresas_id',        
         'invoice_lines'=>$invoice_lines,
         'tp_nf'=>'Tipo da Nota, Inteiro conforme as opções seguintes(0=>Entrada,1=>Saida)',
         'tp_doc'=>'Documento Fiscal, Inteiro conforme as opções seguintes (55=>NFe,65=>NFCe)',        
@@ -78,7 +80,7 @@ $nfeNova = [
         'xJust'=>'Justificativa de entrada em Contingência',
         'natOpe'=>'Natureza da Operação',
         'cpr_lines'=>$faturas,
-		'transportadora'=>$transportadora,       
+	'transportadora'=>$transportadora,       
         'cnpj_cpf',
         'insc_estadual',        
         'nome',
