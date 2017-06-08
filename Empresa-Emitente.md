@@ -115,3 +115,4 @@ Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
      `'nfce_token'=>'Código IBGE da Cidade,`
 `];`
 
+`$ret = $ServiceEmpresasInvoice->create(['data'=>$empresaInvoiceNovo]);`
