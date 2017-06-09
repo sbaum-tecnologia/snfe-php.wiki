@@ -50,6 +50,24 @@ Agora vamos criar as linhas da nota fiscal com os detalhes dos produtos. O array
 	`]`<br>
 `];`<br>
 
+Os dados do destinatário do documento fiscal deverão ser enviados em um array com a estrutura abaixo:
+
+`$destinatário = [`<br>
+                     `'cnpj_cpf'=>'',`<br>
+        `'insc_estadual'=>'',`<br>
+        `'nome'=>'',`<br>
+        `'tp_fiscal'=>'Tipo Fiscal, Inteiro conforme as opções seguintes(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',``<br>
+        `'logradouro'=>'',`<br>
+        `'numero'=>'',`<br>
+        `'cep'=>'00000-000',`<br>
+        `'complemento'=>'',`<br>
+        `'bairro'=>'',`<br>
+        `'estado_id'=>'Código IBGE do Estado',`<br>
+        `'cidade_id'=>'Código IBGE da Cidade',`<br>
+        `'pais_id'=>'Código IBGE do País',`<br>
+        `'email'=>'',`<br>
+        `'telefone'=>'',`<br>
+   `];`
 Abaixo temos a estrutura para criar a Nota Fiscal. São obrigatórios os seguintes campos: EMPRESAS_ID, INVOICE_LINES, TP_NF, TP_DOC, SERIE, TP_FRETE, POSICAOFISCAL_ID, TP_IDDEST, TP_FINNFE, TP_INDFINAL, TP_INDPRES, NATOPE, CNPJ_CPF, NOME, TP_FISCAL, LOGRADOURO, NUMERO, CEP, BAIRRO, ESTADO_ID, CIDADE_ID, PAIS_ID, TP_INDPAG.
 O campo NUMERO_NF é opcional. Caso seja deixado em branco será gerado número na sequência da Série escolhida. 
 
@@ -83,20 +101,7 @@ O campo NUMERO_NF é opcional. Caso seja deixado em branco será gerado número 
         `'natOpe'=>'Natureza da Operação',`<br>
         `'cpr_lines'=>$faturas,`<br>
 	`'transportadora'=>$transportadora,`<br>
-        `'cnpj_cpf'=>'',`<br>
-        `'insc_estadual'=>'',`<br>
-        `'nome'=>'',`<br>
-        `'tp_fiscal'=>'Tipo Fiscal, Inteiro conforme as opções seguintes(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',`
-        `'logradouro'=>'',`<br>
-        `'numero'=>'',`<br>
-        `'cep'=>'00000-000',`<br>
-        `'complemento'=>'',`<br>
-        `'bairro'=>'',`<br>
-        `'estado_id'=>'Código IBGE do Estado',`<br>
-        `'cidade_id'=>'Código IBGE da Cidade',`<br>
-        `'pais_id'=>'Código IBGE do País',`<br>
-        `'email'=>'',`<br>
-        `'telefone'=>'',`<br>
+        `'destinatario'=>$destinatario,`<br>
         `'tp_indPag'=>'Indicador, Inteiro conforme as opções seguintes (NF-e/NFC-e) (0=>Pagamento à Vista,1=>1-Pagamento à Prazo,2=>2-Outros)'`<br>
   `];`
 
