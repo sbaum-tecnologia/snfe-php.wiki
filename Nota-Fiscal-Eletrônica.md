@@ -56,7 +56,7 @@ Os dados do destinatário do documento fiscal deverão ser enviados em um array 
                      `'cnpj_cpf'=>'',`<br>
         `'insc_estadual'=>'',`<br>
         `'nome'=>'',`<br>
-        `'tp_fiscal'=>'Tipo Fiscal, Inteiro conforme as opções seguintes(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',``<br>
+        `'tp_fiscal'=>'Tipo Fiscal, Inteiro conforme as opções seguintes(1=>Contribuinte ICMS,2=>Contribuinte isento de Inscrição no cadastro de Contribuintes do ICMS,9=>Não Contribuinte, que pode ou não possuir Inscrição Estadual no Cadastro de Contribuintes do ICMS)',`<br>
         `'logradouro'=>'',`<br>
         `'numero'=>'',`<br>
         `'cep'=>'00000-000',`<br>
@@ -68,6 +68,8 @@ Os dados do destinatário do documento fiscal deverão ser enviados em um array 
         `'email'=>'',`<br>
         `'telefone'=>'',`<br>
    `];`
+
+
 Abaixo temos a estrutura para criar a Nota Fiscal. São obrigatórios os seguintes campos: EMPRESAS_ID, INVOICE_LINES, TP_NF, TP_DOC, SERIE, TP_FRETE, POSICAOFISCAL_ID, TP_IDDEST, TP_FINNFE, TP_INDFINAL, TP_INDPRES, NATOPE, CNPJ_CPF, NOME, TP_FISCAL, LOGRADOURO, NUMERO, CEP, BAIRRO, ESTADO_ID, CIDADE_ID, PAIS_ID, TP_INDPAG.
 O campo NUMERO_NF é opcional. Caso seja deixado em branco será gerado número na sequência da Série escolhida. 
 
