@@ -104,6 +104,7 @@ O campo NUMERO_NF é opcional. Caso seja deixado em branco será gerado número 
         `'cpr_lines'=>$faturas,`<br>
 	`'transportadora'=>$transportadora,`<br>
         `'destinatario'=>$destinatario,`<br>
+        `'tp_Amb'=>'Identificação do Ambiente, Inteiro conforme as opções seguintes('1'=>'1-Produção','2'=>'2-Homologação')'`,<br>
         `'tp_indPag'=>'Indicador, Inteiro conforme as opções seguintes (NF-e/NFC-e) (0=>Pagamento à Vista,1=>1-Pagamento à Prazo,2=>2-Outros)'`<br>
   `];`
 
