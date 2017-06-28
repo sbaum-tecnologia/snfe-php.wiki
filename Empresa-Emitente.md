@@ -80,7 +80,7 @@ Após termos criado a Empresa, vinculado o Certificado com a Empresa, precisamos
 
 É necessário criar o serviço para comunicação com a API: 
 
-`$ServiceEmpresasInvoice = new SNFe\EmpresasInvoice();`
+`$ServiceEmpresasInvoice = new SNFe\EmpresaInvoice();`
 
 Para criar os Parâmetros Fiscais a API espera uma array com os seguintes dados:
 
