@@ -5,15 +5,15 @@ Neste exemplo iremos criar uma nova Nota Fiscal Eletrônica.
 Caso deseje informar os dados da transportadora crie um array com os dados a seguir:
 
 `$transportadora = [`<br>
-	`'CNPJ_CPF'=>'',`<br>	
-	`'xNome'=>'', `<br>
-	`'IE'=>'',`<br>
-	`'xEnder'=>'',`<br>
-	`'xMun'=>'',`<br>
-	`'UF'=>'',`<br>
-	`'veicTransp_placa'=>'',`<br>
-	`'veicTransp_UF'=>'',`<br>
-	`'veicTransp_RNTC'=>'',`<br>
+	`'Transp_CNPJ_CPF'=>'',`<br>	
+	`'Transp_xNome'=>'', `<br>
+	`'Transp_IE'=>'',`<br>
+	`'Transp_xEnder'=>'',`<br>
+	`'Transp_xMun'=>'',`<br>
+	`'Transp_UF'=>'',`<br>
+	`'Transp_veicTransp_placa'=>'',`<br>
+	`'Transp_veicTransp_UF'=>'',`<br>
+	`'Transp_veicTransp_RNTC'=>'',`<br>
 `];`
 
 No caso de pagamento parcelado com informação dos detalhes das faturas crie um array com os dados abaixo. Para cada fatura será necessário passar um array.
